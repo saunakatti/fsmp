@@ -17,6 +17,3 @@ entry.
 __Lots of basic info about the server can be found here:__  
 <https://www.friendlysmp.com/wiki>
 
-## Contributing to the Archive
-
-

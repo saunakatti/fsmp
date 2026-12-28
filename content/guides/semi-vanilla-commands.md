@@ -3,6 +3,7 @@ title: Commands for Semi Vanilla
 tags: guide, help
 created: 28/12/2026
 updated: 28/12/2026
+draft: true
 ---
 
 Semi Vanilla has tons of useful commands. Some of them can be
