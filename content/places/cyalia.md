@@ -1,6 +1,6 @@
 ---
 title: Cyalia
-tags: town, warp
+tags: town, warp, place
 created: 28/12/2026
 updated: 28/12/2026
 ---
@@ -15,12 +15,8 @@ The town info board states that _Unicornee_ is currently taking care of the town
 
 ## Warp
 
-Cyalia has a public warp. You can warp there with the following
-command:
-
-```txt
-/warp cyalia
-```
+Cyalia has a public warp. You can warp there with
+`/warp cyalia`.
 
 ## Rules
 
@@ -44,14 +40,16 @@ The list of citizens comes from names found on houses
 in Cyalia. It is in no way accurate and doesn't take into
 account player activity. Players known to be active marked.
 
+Last update: __28/12/2026__
+
 ### Active
 
 - Unicornee [24332, 68, 5563]
 - M9Twister6 [24299, 63, 5613]
+- UG_ALLSTAR [24335, 64, 5611]
 
 ### Unknown
 
-- UG_ALLSTAR [24335, 64, 5611]
 
 ### List of Citizens from Member Board
 

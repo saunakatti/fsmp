@@ -1,6 +1,6 @@
 ---
 title: Market
-tags: shops, places, warps
+tags: shop, place, warp
 aliases: marketplace, shopping district
 ---
 

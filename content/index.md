@@ -9,10 +9,12 @@ updated: 28/12/2026
 > since I might wanna use it for personal stuff if it proves useful.
 > Expect endless WIP entries and mistakes.
 
+![FSMP Archive Header](./assets/fsmp-archive-1.webp)
+
 This archive is managed by [The Porridge Foundation](./Organizations/porridge_foundation.md).
-Most of this archive will be focusing on the [semi-vanilla](./server/semi-vanilla.md) server
-and everything here will be part of the semi-vanilla server unless otherwise stated in the
-entry.
+Most of this archive will be focusing on the [semi-vanilla](./server/semi-vanilla.md) server.
+
+The archive uses `day/month/year` time format.
 
 __Lots of basic info about the server can be found here:__  
 <https://www.friendlysmp.com/wiki>

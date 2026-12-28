@@ -11,7 +11,7 @@ _1st logo sketch_
 The Porridge Foundation is an organization working on
 [FriendlySMP](../Server/friendlysmp.md). The foundation manages
 [FriendlySMP Archive](../index.md). The foundation has 1 member
-and was established in December, 2026.
+and was established in December 2026.
 
 The foundation's core task is gathering and distributing trustworthy
 information.
